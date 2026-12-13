@@ -1,0 +1,11 @@
+id,kind,name,parent_id,moved_at_utc,description,synonyms,retired_names,colour,icon,merged_into_id,archived_at_utc,created_at_utc,updated_at_utc,deleted_at_utc,is_income
+2Jxf4WzVmSyN,category,"Savings, ""rainy day""",,2026-12-13T17:29:57.343Z,,[],[],,,,,2026-12-13T17:29:57.343Z,2026-12-13T17:29:57.343Z,,
+7Xh5fdfhfFrd,merchant,Kiezkaffee,,2026-12-13T17:29:57.343Z,,[],[],,,,,2026-12-13T17:29:57.343Z,2026-12-13T17:29:57.343Z,,
+89BruA2UFe9S,journey,Москва 2026,,2026-12-13T17:29:57.343Z,,[],[],,,,,2026-12-13T17:29:57.343Z,2026-12-13T17:29:57.343Z,,
+CnPtuyU7SCqu,tag,obsolete,,2026-12-13T17:29:57.342Z,,[],[],#000000,"{""kind"":""set"",""set"":""pi"",""name"":""times""}",,,2026-12-13T17:29:57.342Z,2026-12-13T17:29:57.342Z,2026-12-13T17:29:57.342Z,
+OAEZRB621wEu,category,Food,,2026-12-13T17:29:57.342Z,,[],[],,,,,2026-12-13T17:29:57.342Z,2026-12-13T17:29:57.342Z,,
+Qbyvu4bBkOhM,location,Nowhere,,2026-12-13T17:29:57.341Z,,[],[],,,,,2026-12-13T17:29:57.341Z,2026-12-13T17:29:57.341Z,2026-12-13T17:29:57.341Z,
+T0hfbZEICt9i,tag,travel ✈️,,2026-12-13T17:29:57.342Z,"Trips, ""holidays"", etc.",[],[],#0088ff,"{""kind"":""set"",""set"":""pi"",""name"":""globe""}",,,2026-12-13T17:29:57.342Z,2026-12-13T17:29:57.342Z,,
+n2Go1iU80SiF,tag,food,,2026-12-13T17:29:57.342Z,,"[""еда"",""Essen""]",[],#ff8800,"{""kind"":""set"",""set"":""pi"",""name"":""shopping-cart""}",,,2026-12-13T17:29:57.342Z,2026-12-13T17:29:57.342Z,,
+zVYlAFYXtdZM,location,"Café ""Zum Löwen"", Kreuzberg",,2026-12-13T17:29:57.340Z,"First line
+second line, with ""quotes""","[""coffee"",""кофе""]",[],,,,,2026-12-13T17:29:57.340Z,2026-12-13T17:29:57.340Z,,

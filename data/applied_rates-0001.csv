@@ -1,0 +1,4 @@
+id,date,currency_a,currency_b,rate,provider,via,reference_date,created_at_utc,updated_at_utc,deleted_at_utc
+56c52ba4-59c8-5893-9314-fb8f5f5eeb88,2026-10-17,EUR,RUB,98.5123,manual,,2026-10-17,2026-12-13T17:29:57.343Z,2026-12-13T17:29:57.343Z,
+8b478c53-6810-59ad-900f-37ac7fcad54b,2026-10-17,EUR,MILES,,,,,2026-12-13T17:29:57.343Z,2026-12-13T17:29:57.343Z,
+d2e8a0c4-ded7-5e23-b879-ab5c681f3d65,2026-10-17,EUR,USD,1.0842,ecb,,2026-10-16,2026-12-13T17:29:57.343Z,2026-12-13T17:29:57.343Z,
