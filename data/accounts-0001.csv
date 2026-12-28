@@ -1,3 +1,3 @@
 id,name,balance_currency,balance_value,balance_scale,is_cash,tags,colour,icon,grouping_id,sort_order,archived_at_utc,created_at_utc,updated_at_utc,deleted_at_utc
-2SsnMbwha8v4,"Наличные, рубли",RUB,1985123,2,0,[],#445566,"{""kind"":""set"",""set"":""pi"",""name"":""money-bill""}",,0,,2026-12-28T08:46:12.110Z,2026-12-28T08:46:12.110Z,
-7YjUj0uINJN1,Girokonto,EUR,-10450,2,0,"[""aS2a5xDAKlNP""]",#112233,"{""kind"":""set"",""set"":""pi"",""name"":""wallet""}",QCJ4IL2DMJ22,0,,2026-12-28T08:46:12.109Z,2026-12-28T08:46:12.109Z,
+2SsnMbwha8v4,"Наличные, рубли",RUB,1960123,2,0,[],#445566,"{""kind"":""set"",""set"":""pi"",""name"":""money-bill""}",,0,,2026-12-28T08:46:12.110Z,2026-12-28T08:46:12.110Z,
+7YjUj0uINJN1,Girokonto,EUR,-2983520,2,0,"[""aS2a5xDAKlNP""]",#112233,"{""kind"":""set"",""set"":""pi"",""name"":""wallet""}",QCJ4IL2DMJ22,0,,2026-12-28T08:46:12.109Z,2026-12-28T08:46:12.109Z,
