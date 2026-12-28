@@ -1,0 +1,11 @@
+id,kind,name,parent_id,moved_at_utc,description,synonyms,retired_names,colour,icon,merged_into_id,archived_at_utc,created_at_utc,updated_at_utc,deleted_at_utc,is_income,sort_order
+3fEcv1nlCwJW,merchant,Kiezkaffee,,2026-12-28T08:48:25.311Z,,[],[],,,,,2026-12-28T08:48:25.311Z,2026-12-28T08:48:25.311Z,,,
+QA7f1A4Lvwkl,journey,Москва 2026,,2026-12-28T08:48:25.311Z,,[],[],,,,,2026-12-28T08:48:25.311Z,2026-12-28T08:48:25.311Z,,,
+d1mUsiiWxduo,category,"Savings, ""rainy day""",,2026-12-28T08:48:25.311Z,,[],[],,,,,2026-12-28T08:48:25.311Z,2026-12-28T08:48:25.311Z,,,
+hepj3oLgsAQ7,tag,obsolete,,2026-12-28T08:48:25.310Z,,[],[],#000000,"{""kind"":""set"",""set"":""pi"",""name"":""times""}",,,2026-12-28T08:48:25.310Z,2026-12-28T08:48:25.310Z,2026-12-28T08:48:25.310Z,,
+kBkxW5beN6fc,location,Nowhere,,2026-12-28T08:48:25.309Z,,[],[],,,,,2026-12-28T08:48:25.309Z,2026-12-28T08:48:25.309Z,2026-12-28T08:48:25.309Z,,
+kROGOhY0zAD0,location,"Café ""Zum Löwen"", Kreuzberg",,2026-12-28T08:48:25.308Z,"First line
+second line, with ""quotes""","[""coffee"",""кофе""]",[],,,,,2026-12-28T08:48:25.308Z,2026-12-28T08:48:25.308Z,,,
+nY2WoTCcAYVW,tag,travel ✈️,,2026-12-28T08:48:25.310Z,"Trips, ""holidays"", etc.",[],[],#0088ff,"{""kind"":""set"",""set"":""pi"",""name"":""globe""}",,,2026-12-28T08:48:25.310Z,2026-12-28T08:48:25.310Z,,,
+t2BuJAYxvv9P,tag,food,,2026-12-28T08:48:25.310Z,,"[""еда"",""Essen""]",[],#ff8800,"{""kind"":""set"",""set"":""pi"",""name"":""shopping-cart""}",,,2026-12-28T08:48:25.310Z,2026-12-28T08:48:25.310Z,,,
+w1E6Vu8KHObe,category,Food,,2026-12-28T08:48:25.310Z,,[],[],,,,,2026-12-28T08:48:25.310Z,2026-12-28T08:48:25.310Z,,,
