@@ -1,5 +1,6 @@
 id,kind,name,parent_id,moved_at_utc,description,synonyms,retired_names,colour,icon,merged_into_id,archived_at_utc,created_at_utc,updated_at_utc,deleted_at_utc,is_income,sort_order
 3fEcv1nlCwJW,merchant,Kiezkaffee,,2026-12-28T08:48:25.311Z,,[],[],,,,,2026-12-28T08:48:25.311Z,2026-12-28T08:48:25.311Z,,,
+3xaxEGQSHwPp,tag,added-on-A,,2026-12-28T08:49:36.797Z,,[],[],#abcdef,"{""kind"":""set"",""set"":""pi"",""name"":""star""}",,,2026-12-28T08:49:36.797Z,2026-12-28T08:49:36.797Z,,,
 QA7f1A4Lvwkl,journey,Москва 2026,,2026-12-28T08:48:25.311Z,,[],[],,,,,2026-12-28T08:48:25.311Z,2026-12-28T08:48:25.311Z,,,
 d1mUsiiWxduo,category,"Savings, ""rainy day""",,2026-12-28T08:48:25.311Z,,[],[],,,,,2026-12-28T08:48:25.311Z,2026-12-28T08:48:25.311Z,,,
 hepj3oLgsAQ7,tag,obsolete,,2026-12-28T08:48:25.310Z,,[],[],#000000,"{""kind"":""set"",""set"":""pi"",""name"":""times""}",,,2026-12-28T08:48:25.310Z,2026-12-28T08:48:25.310Z,2026-12-28T08:48:25.310Z,,
