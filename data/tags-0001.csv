@@ -1,6 +1,7 @@
 id,kind,name,parent_id,moved_at_utc,description,synonyms,retired_names,colour,icon,merged_into_id,archived_at_utc,created_at_utc,updated_at_utc,deleted_at_utc,is_income,sort_order
 4nfmfZdlHZ3K,tag,travel ✈️,,2026-12-28T08:46:12.107Z,"Trips, ""holidays"", etc.",[],[],#0088ff,"{""kind"":""set"",""set"":""pi"",""name"":""globe""}",,,2026-12-28T08:46:12.107Z,2026-12-28T08:46:12.107Z,,,
 5X90uEtUKZvj,journey,Москва 2026,,2026-12-28T08:46:12.108Z,,[],[],,,,,2026-12-28T08:46:12.108Z,2026-12-28T08:46:12.108Z,,,
+86Cavg2P5bXl,tag,added-on-A,,2026-12-28T08:47:22.194Z,,[],[],#abcdef,"{""kind"":""set"",""set"":""pi"",""name"":""star""}",,,2026-12-28T08:47:22.194Z,2026-12-28T08:47:22.194Z,,,
 IMhzM0d4qzTc,tag,obsolete,,2026-12-28T08:46:12.107Z,,[],[],#000000,"{""kind"":""set"",""set"":""pi"",""name"":""times""}",,,2026-12-28T08:46:12.107Z,2026-12-28T08:46:12.107Z,2026-12-28T08:46:12.107Z,,
 Rger1sw49J0G,category,Food,,2026-12-28T08:46:12.108Z,,[],[],,,,,2026-12-28T08:46:12.108Z,2026-12-28T08:46:12.108Z,,,
 XetElaPtGMsv,category,"Savings, ""rainy day""",,2026-12-28T08:46:12.108Z,,[],[],,,,,2026-12-28T08:46:12.108Z,2026-12-28T08:46:12.108Z,,,
