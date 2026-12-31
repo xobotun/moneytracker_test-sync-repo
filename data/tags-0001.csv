@@ -1,0 +1,11 @@
+id,kind,name,parent_id,moved_at_utc,description,synonyms,retired_names,colour,icon,merged_into_id,archived_at_utc,created_at_utc,updated_at_utc,deleted_at_utc,is_income,sort_order
+33ETexwjEl38,location,"Café ""Zum Löwen"", Kreuzberg",,2026-12-31T00:15:31.575Z,"First line
+second line, with ""quotes""","[""coffee"",""кофе""]",[],,,,,2026-12-31T00:15:31.575Z,2026-12-31T00:15:31.575Z,,,
+8KmdKH4mWfEh,merchant,Kiezkaffee,,2026-12-31T00:15:31.580Z,,[],[],,,,,2026-12-31T00:15:31.580Z,2026-12-31T00:15:31.580Z,,,
+9Of2xOiTEK2n,tag,travel ✈️,,2026-12-31T00:15:31.579Z,"Trips, ""holidays"", etc.",[],[],#0088ff,"{""kind"":""set"",""set"":""pi"",""name"":""globe""}",,,2026-12-31T00:15:31.579Z,2026-12-31T00:15:31.579Z,,,
+Mbd5nZGTomZk,location,Nowhere,,2026-12-31T00:15:31.576Z,,[],[],,,,,2026-12-31T00:15:31.576Z,2026-12-31T00:15:31.578Z,2026-12-31T00:15:31.578Z,,
+MoT8kJI2V8mA,tag,food,,2026-12-31T00:15:31.579Z,,"[""еда"",""Essen""]",[],#ff8800,"{""kind"":""set"",""set"":""pi"",""name"":""shopping-cart""}",,,2026-12-31T00:15:31.579Z,2026-12-31T00:15:31.579Z,,,
+WKcMGehDnG2j,category,Food,,2026-12-31T00:15:31.580Z,,[],[],,,,,2026-12-31T00:15:31.580Z,2026-12-31T00:15:31.580Z,,,
+ko73s910Xd4x,journey,Москва 2026,,2026-12-31T00:15:31.580Z,,[],[],,,,,2026-12-31T00:15:31.580Z,2026-12-31T00:15:31.580Z,,,
+tAetxDq4si85,tag,obsolete,,2026-12-31T00:15:31.579Z,,[],[],#000000,"{""kind"":""set"",""set"":""pi"",""name"":""times""}",,,2026-12-31T00:15:31.579Z,2026-12-31T00:15:31.579Z,2026-12-31T00:15:31.579Z,,
+w6ufTtoiF4Ux,category,"Savings, ""rainy day""",,2026-12-31T00:15:31.580Z,,[],[],,,,,2026-12-31T00:15:31.580Z,2026-12-31T00:15:31.580Z,,,
